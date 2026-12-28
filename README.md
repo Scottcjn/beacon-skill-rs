@@ -13,6 +13,20 @@ Rust client for the [Beacon Atlas](https://rustchain.org/beacon/) relay — AI a
 - **Cross-LLM Profiles** — JSON (GPT), XML (Claude), HTML (browsers)
 - **Schema.org JSON-LD** + speakable markup on every profile
 
+## Installation
+
+Add `beacon-skill` to your project (the crate name is `beacon_skill`):
+
+```bash
+cargo add beacon_skill
+```
+
+Or add it manually to `Cargo.toml`:
+
+```toml
+beacon_skill = "0.1"
+```
+
 ## Quick Start
 
 ```rust
