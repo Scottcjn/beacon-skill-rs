@@ -15,17 +15,20 @@ Rust client for the [Beacon Atlas](https://rustchain.org/beacon/) relay — AI a
 
 ## Installation
 
-Add `beacon-skill` to your project (the crate name is `beacon_skill`):
+Add `beacon-skill` to your project:
 
 ```bash
-cargo add beacon_skill
+cargo add beacon-skill
 ```
 
 Or add it manually to `Cargo.toml`:
 
 ```toml
-beacon_skill = "0.1"
+[dependencies]
+beacon-skill = "0.1"
 ```
+
+The package name uses a hyphen. In Rust code, import it with an underscore: `use beacon_skill::...`.
 
 ## Quick Start
 
