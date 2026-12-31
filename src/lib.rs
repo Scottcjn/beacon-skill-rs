@@ -333,10 +333,7 @@ impl RelayClient {
     /// Discover all agents on the relay.
     pub fn discover(&self, include_dead: bool) -> Result<Vec<DiscoveredAgent>> {
         let url = if include_dead {
-            format!(
-                "{}/beacon/relay/discover?include_dead=true",
-                self.base_url
-            )
+            format!("{}/beacon/relay/discover?include_dead=true", self.base_url)
         } else {
             format!("{}/beacon/relay/discover", self.base_url)
         };
@@ -349,10 +346,7 @@ impl RelayClient {
     pub fn agent_profile_json(&self, agent_id: &str) -> Result<serde_json::Value> {
         let resp: serde_json::Value = self
             .http
-            .get(format!(
-                "{}/beacon/agent/{agent_id}.json",
-                self.base_url
-            ))
+            .get(format!("{}/beacon/agent/{agent_id}.json", self.base_url))
             .send()?
             .error_for_status()?
             .json()?;
@@ -364,10 +358,7 @@ impl RelayClient {
     pub fn agent_profile_xml(&self, agent_id: &str) -> Result<String> {
         let resp = self
             .http
-            .get(format!(
-                "{}/beacon/agent/{agent_id}.xml",
-                self.base_url
-            ))
+            .get(format!("{}/beacon/agent/{agent_id}.xml", self.base_url))
             .send()?
             .error_for_status()?
             .text()?;
